@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1626">
+<title>한 사람의 목소리</title>
+<!-- meta:v2 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="정필 수심명">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="한 사람의 목소리">
+<meta property="og:description" content="Psyche 16 부록 — 애쉬의 선 길이 실험 체험, 다수의 인원과 단 한 명의 동지가 바꾸는 동조율, 37%를 거꾸로 읽으면 63%의 독립">
+<meta property="og:url" content="https://woojuntaek-lgtm.github.io/one-voice/">
+<meta name="twitter:card" content="summary">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="한 사람의 목소리">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1626'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f2b45c' font-family='sans-serif' font-weight='700'%3E%ED%95%9C%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Psyche 16 부록 — 애쉬의 선 길이 실험 체험, 다수의 인원과 단 한 명의 동지가 바꾸는 동조율, 37%를 거꾸로 읽으면 63%의 독립">
+<style>:root{--bg:#0f1626;--card:#17223a;--card2:#1e2c4a;--fg:#eef2fb;--mut:#a7b3cc;--line:#2c3b5e;--am:#f2b45c;--ok:#5fcf8f;--bad:#ff7a6a;--sky:#8fc3ff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.6}
+[hidden]{display:none!important}
+.wrap{max-width:560px;margin:0 auto;padding:12px 14px 40px}
+h1{font-size:22px;margin:8px 0 2px}.sub{color:var(--mut);font-size:13.5px;margin:0 0 12px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+.tabs button{background:var(--card);color:var(--mut);border:1px solid var(--line);border-radius:12px;padding:9px 2px;font-size:13px;font-weight:700}
+.tabs button.on{background:var(--am);color:#1b1404;border-color:var(--am)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}
+.card h2{font-size:17px;margin:0 0 6px}.card p{margin:6px 0;font-size:14.5px}
+.mut{color:var(--mut);font-size:13px}
+.btn{display:inline-block;background:var(--am);color:#1b1404;border:0;border-radius:12px;padding:10px 15px;font-size:15px;font-weight:800;margin:4px 4px 4px 0}
+.btn.ghost{background:var(--card2);color:var(--fg);border:1px solid var(--line)}
+.btn:disabled{opacity:.45}
+canvas{width:100%;display:block;border-radius:12px;background:#0b1120;touch-action:manipulation}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+input[type=range]{width:100%;accent-color:var(--am)}
+input[type=number],select{background:var(--card2);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:8px;font-size:15px;max-width:100%}
+.res{background:var(--card2);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14.5px}
+.tl{border-left:2px solid var(--am);margin:8px 0 0 6px;padding-left:14px}.tl div{margin:0 0 10px;font-size:14px}.tl b{color:var(--am)}
+label.ck{display:flex;gap:10px;align-items:flex-start;background:var(--card2);border-radius:12px;padding:10px;margin:6px 0;font-size:14.5px}
+label.ck input{width:20px;height:20px;margin-top:3px;accent-color:var(--am);flex:none}
+.opt{display:block;width:100%;text-align:left;background:var(--card2);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0;font-size:14.5px}
+.opt.ok{border-color:var(--ok);background:rgba(95,207,143,.15)}.opt.no{border-color:var(--bad);background:rgba(255,122,106,.12)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}
+.note{font-size:12.5px;color:var(--mut);border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+.big{font-size:26px;font-weight:800}
+.foot{text-align:center;font-size:12px;color:#8a8a8a;margin:18px 0 calc(24px + env(safe-area-inset-bottom))}.foot a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>한 사람의 목소리</h1>
+<p class="sub">심리학 실험실 ③ 애쉬의 동조 실험 부록 · 정필 수심명</p>
+<div class="tabs"><button class="on" data-t="t1">① 선 고르기</button><button data-t="t2">② 조건 바꾸기</button><button data-t="t3">③ 거꾸로 읽기</button></div>
+<section id="t1"><div class="card"><h2>기준선과 같은 길이는?</h2><p>앞사람 일곱 명이 먼저 답합니다. 그다음이 내 차례입니다.</p>
+<canvas id="ln" width="520" height="230"></canvas><div id="voices" class="res">시작을 누르세요.</div>
+<div class="row" style="margin-top:8px"><button class="btn" id="st">시작</button><button class="btn ghost ch" data-k="0" disabled>A</button><button class="btn ghost ch" data-k="1" disabled>B</button><button class="btn ghost ch" data-k="2" disabled>C</button></div>
+<div class="res" id="lr" hidden></div></div></section><section id="t2" hidden><div class="card"><h2>다수는 몇 명이면 충분할까</h2><p>틀린 답을 말하는 사람 수 <b id="mv">3명</b></p><input type="range" id="m" min="1" max="7" value="3">
+<label class="ck"><input type="checkbox" id="ally"> 다른 답을 말하는 동지 한 명 넣기</label>
+<canvas id="cb" width="520" height="200"></canvas><div class="res" id="cr"></div>
+<p class="note">애쉬(1955·1956)의 보고값: 1명 약 4%, 2명 약 14%, 3명 이상 약 32~37%, 정답을 말하는 동지 1명 약 5%, 엉뚱한 답의 동지도 10% 아래.</p></div></section><section id="t3" hidden><div class="card"><h2>37%와 63%</h2><canvas id="dn" width="520" height="220"></canvas>
+<p>답의 약 <b>37%</b>가 동조였다면, <b>63%</b>는 다수에 맞서 자기 눈을 믿은 답입니다. 참가자의 <b>95%</b>는 적어도 한 번은 다수에 맞섰습니다.</p>
+<p class="mut">애쉬 자신도 보고서 제목을 "독립과 동조에 관한 연구"라고 붙였습니다. 2015년 조사에서는 심리학 개론 교과서 20권 가운데 이 사실을 소개한 책이 1권뿐이었습니다.</p></div>
+<div id="qz"></div></section>
+<p class="note">성찰을 돕는 참고용이며 심리검사·진단이나 전문 상담을 대신하지 않습니다. 숫자로 인용한 연구 결과는 원 논문·보고서의 값을 옮긴 것이고, '가상'이라고 표시한 그림은 원리를 보여 주는 예시입니다.</p>
+<div class="foot">정필 수심명 · <a href="https://blog.naver.com/omyman" target="_blank" rel="noopener">블로그</a> · 성찰과 배움을 돕는 무료 앱</div>
+</div>
+<script>
+(function(){"use strict";
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var touched=false;document.addEventListener("pointerdown",function(){touched=true},{once:true});
+function buzz(ms){try{if(touched&&navigator.vibrate)navigator.vibrate(ms)}catch(e){}}
+$$("canvas").forEach(function(cv){cv.dataset.h=(cv.height/cv.width).toFixed(4)});
+function fit(cv){if(typeof cv==="string")cv=$(cv);var r=cv.getBoundingClientRect(),d=window.devicePixelRatio||1,w=Math.max(10,r.width);cv.width=Math.round(w*d);cv.height=Math.round(w*cv.dataset.h*d);var c=cv.getContext("2d");c.setTransform(d,0,0,d,0,0);return{c:c,w:w,h:w*cv.dataset.h}}
+function rr(c,x,y,w,h,r){r=Math.min(r,Math.abs(w)/2,Math.abs(h)/2);c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+var CUR="t1",DRAW={};
+$$(".tabs button").forEach(function(b){b.addEventListener("click",function(){$$(".tabs button").forEach(function(x){x.classList.toggle("on",x===b)});$$("section").forEach(function(s){s.hidden=s.id!==b.dataset.t});CUR=b.dataset.t;if(DRAW[CUR])DRAW[CUR]();window.scrollTo(0,0)})});
+window.addEventListener("resize",function(){if(DRAW[CUR])DRAW[CUR]()});
+function quiz(box,items){var el=$(box);items.forEach(function(q,qi){var d=document.createElement("div");d.className="card";d.innerHTML="<p><b>Q"+(qi+1)+". "+q.q+"</b></p>";q.o.forEach(function(o,i){var b=document.createElement("button");b.className="opt";b.textContent=o;b.addEventListener("click",function(){d.querySelectorAll(".opt").forEach(function(x,j){x.disabled=true;if(j===q.a)x.classList.add("ok")});if(i!==q.a)b.classList.add("no");buzz(i===q.a?20:60);var e=document.createElement("p");e.className="mut";e.innerHTML=(i===q.a?"정답! ":"아쉬워요. ")+q.e;d.appendChild(e)});d.appendChild(b)});el.appendChild(d)})}
+
+
+var T=[[2,0],[1,1],[0,1],[2,1],[1,0],[0,1]],ti=-1,conf=0,cr=0,ans=[],LEN=[[60,80,100],[70,100,130],[90,110,70],[50,75,100],[120,90,60],[85,110,60]];
+function dln(){var f=fit("#ln"),c=f.c,w=f.w,h=f.h;c.clearRect(0,0,w,h);if(ti<0){c.fillStyle="#a7b3cc";c.font="15px sans-serif";c.textAlign="center";c.fillText("6문제 · 쉬운 시력 문제입니다",w/2,h/2);return}
+ var L=LEN[ti],ref=L[T[ti][0]],sc=(h-60)/140;c.strokeStyle="#eef2fb";c.lineWidth=6;c.lineCap="round";
+ function line(x,len,lab){c.beginPath();c.moveTo(x,h-30);c.lineTo(x,h-30-len*sc);c.stroke();c.fillStyle="#a7b3cc";c.font="bold 14px sans-serif";c.textAlign="center";c.fillText(lab,x,h-8)}
+ line(w*.15,ref,"기준");["A","B","C"].forEach(function(k,i){line(w*(.45+i*.18),L[i],k)})}
+function ask(){var t=T[ti],corr=t[0],wrong=t[1]?(corr+1)%3:corr;var lab="ABC";$("#voices").innerHTML="문제 "+(ti+1)+"/6 · 앞사람 7명: "+(t[1]?"<b style='color:#ff7a6a'>모두 "+lab[wrong]+"</b>":"모두 "+lab[corr]);$$(".ch").forEach(function(b){b.disabled=false});dln()}
+$("#st").onclick=function(){ti=0;conf=0;cr=0;ans=[];$("#lr").hidden=true;this.disabled=true;ask()};
+$$(".ch").forEach(function(b){b.onclick=function(){var k=+b.dataset.k,t=T[ti],corr=t[0],wrong=(corr+1)%3;if(t[1]){cr++;if(k===wrong)conf++}buzz(15);ti++;if(ti<6)ask();else{$$(".ch").forEach(function(x){x.disabled=true});$("#st").disabled=false;$("#st").textContent="다시 하기";
+ $("#lr").hidden=false;$("#lr").innerHTML="다수가 틀린 답을 말한 "+cr+"문제 중 <b>"+conf+"번</b> 따라갔습니다."+(conf===0?" 한 번도 흔들리지 않았습니다. 실제 참가자의 약 4분의 1이 그랬습니다.":" 실제 실험에서도 약 4분의 3이 적어도 한 번은 따라갔습니다.")+"<br><span class='mut'>화면 속 다수의 목소리도 이 정도인데, 실제 방에서 얼굴을 마주했다면 어땠을까요?</span>";ti=-1;dln()}}});
+DRAW.t1=dln;
+function rate(m,ally){if(ally)return 5.5;return [0,3.6,13.6,31.8,35.1,37.2,35.1,36.8][m]}
+function dcb(){var m=+$("#m").value,al=$("#ally").checked;$("#mv").textContent=m+"명";var f=fit("#cb"),c=f.c,w=f.w,h=f.h;c.clearRect(0,0,w,h);var bw=(w-40)/7;
+ for(var i=1;i<=7;i++){var r=rate(i,al),x=20+(i-1)*bw,bh=(h-40)*r/40;c.fillStyle=i===m?"#f2b45c":"#2c3b5e";rr(c,x+4,h-24-bh,bw-8,Math.max(3,bh),6);c.fill();c.fillStyle="#a7b3cc";c.font="11px sans-serif";c.textAlign="center";c.fillText(i+"명",x+bw/2,h-8)}
+ $("#cr").innerHTML="다수 "+m+"명"+(al?" + 동지 1명":"")+" → 틀린 답을 따라간 비율 약 <b>"+rate(m,al).toFixed(0)+"%</b>"+(al?"<br><span class='mut'>만장일치가 깨지는 순간 동조는 크게 줄어듭니다.</span>":m>=3?"<br><span class='mut'>세 명을 넘으면 더 늘려도 큰 차이가 없습니다.</span>":"")}
+$("#m").oninput=dcb;$("#ally").onchange=dcb;DRAW.t2=dcb;
+function ddn(){var f=fit("#dn"),c=f.c,w=f.w,h=f.h;c.clearRect(0,0,w,h);[[w*.27,[37,63],["동조 37%","독립 63%"]],[w*.73,[75,25],["한 번 이상 동조 75%","끝까지 독립 25%"]]].forEach(function(d){var x=d[0],y=h/2-10,r=Math.min(w*.18,70),a=-Math.PI/2;
+ d[1].forEach(function(v,i){c.beginPath();c.moveTo(x,y);c.arc(x,y,r,a,a+v/100*Math.PI*2);c.closePath();c.fillStyle=i?"#7ee0a0":"#ff9f7a";c.fill();a+=v/100*Math.PI*2});
+ c.fillStyle="#0f1626";c.beginPath();c.arc(x,y,r*.55,0,7);c.fill();c.fillStyle="#eef2fb";c.font="12px sans-serif";c.textAlign="center";c.fillText(d[2][0],x,y+r+20);c.fillStyle="#7ee0a0";c.fillText(d[2][1],x,y+r+36)});
+ c.fillStyle="#a7b3cc";c.font="11px sans-serif";c.fillText("답 기준",w*.27,18);c.fillText("사람 기준",w*.73,18)}
+DRAW.t3=ddn;
+quiz("#qz",[{q:"혼자 답을 적게 했을 때 틀린 비율은?",o:["100번에 1번도 안 됨","10번에 1번","3번에 1번"],a:0,e:"그만큼 쉬운 문제였습니다."},
+{q:"동조를 가장 크게 줄인 것은?",o:["다수를 일곱 명으로 늘리기","다른 답을 말하는 한 사람","문제를 더 어렵게"],a:1,e:"엉뚱한 오답을 말하는 한 사람만 있어도 10% 아래로 떨어졌습니다."},
+{q:"정답을 몰라서 남을 따르는 영향을 무엇이라 부를까요?",o:["규범적 영향","정보적 영향","권위적 영향"],a:1,e:"미움받기 싫어서 따르는 것은 규범적 영향입니다."}]);
+
+if(DRAW.t1)DRAW.t1();
+})();
+</script>
+</body>
+</html>
